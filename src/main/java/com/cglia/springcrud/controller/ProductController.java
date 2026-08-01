@@ -18,6 +18,7 @@ import com.cglia.springcrud.service.ProductService;
 @RestController
 @CrossOrigin("*")
 @RequestMapping("/api")
+//Product Controller
 public class ProductController {
 
 	private static final Logger logger =
