@@ -15,7 +15,7 @@ import org.springframework.web.client.RestTemplate;
 @RestController
 @RequestMapping("/api")
 @CrossOrigin("*")
-//Consumer Web Service Class
+
 public class ConsumeWebService {
 
     private static final Logger logger =
